@@ -29,7 +29,7 @@ from somark.resources.usage import UsageClient, AsyncUsageClient
 from somark.resources.pdf import PDFProcessor
 from somark.resources.preview import SoMarkDownPreview
 
-__version__ = "0.3.1"
+__version__ = "0.3.2"
 
 __all__ = [
     "SoMark", "AsyncSoMark",
